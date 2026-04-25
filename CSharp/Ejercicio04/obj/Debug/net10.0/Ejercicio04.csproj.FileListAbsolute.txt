@@ -1,0 +1,14 @@
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\bin\Debug\net10.0\Ejercicio04.exe
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\bin\Debug\net10.0\Ejercicio04.deps.json
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\bin\Debug\net10.0\Ejercicio04.runtimeconfig.json
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\bin\Debug\net10.0\Ejercicio04.dll
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\bin\Debug\net10.0\Ejercicio04.pdb
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\obj\Debug\net10.0\Ejercicio04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\obj\Debug\net10.0\Ejercicio04.AssemblyInfoInputs.cache
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\obj\Debug\net10.0\Ejercicio04.AssemblyInfo.cs
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\obj\Debug\net10.0\Ejercicio04.csproj.CoreCompileInputs.cache
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\obj\Debug\net10.0\Ejercicio04.dll
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\obj\Debug\net10.0\refint\Ejercicio04.dll
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\obj\Debug\net10.0\Ejercicio04.pdb
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\obj\Debug\net10.0\Ejercicio04.genruntimeconfig.cache
+C:\Users\RENZO\Desktop\Repositorio\Semana4\CSharp\Ejercicio04\obj\Debug\net10.0\ref\Ejercicio04.dll
